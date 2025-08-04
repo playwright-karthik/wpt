@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><title>TTI Test</title></head>
+<body>
+<h1>Blocking JS Below</h1>
+<script>
+  const start = Date.now();
+  while (Date.now() - start < 5000) {} // Block main thread
+</script>
+</body>
+</html>
